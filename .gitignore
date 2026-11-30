@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+dataset/
+data/
+
+results/gradcam/
+results/plots/
+results/visualizations/
+
+.ipynb_checkpoints/
+.vscode/
